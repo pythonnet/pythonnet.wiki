@@ -2,11 +2,11 @@ Welcome to the pythonnet wiki!
 
 This home page just contains links to the following articles:
 
-1. Installation.
+1. [Installation](https://github.com/pythonnet/pythonnet/wiki/Installation).
 
-2. FAQ.
+2. [FAQ on SO](http://stackoverflow.com/questions/tagged/python.net?sort=votes).
 
-3. Troubleshooting wiki.
+3. [Troubleshooting on Windows](https://github.com/pythonnet/pythonnet/wiki/pythonnet-troubleshooting-wiki-on-Windows).
 
 4. Projects using pythonnet.
 
