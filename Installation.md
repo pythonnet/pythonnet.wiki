@@ -1,4 +1,4 @@
-1. PyPI:
+* PyPI:
 
 `pip install pythonnet`
 
@@ -8,19 +8,19 @@ Wheels on Windows are available.
 
 TODO: [Manylinux Wheels] (https://github.com/pythonnet/pythonnet/issues/258).
 
-2. Github:
+* Github:
 
 `pip install git+https://github.com/pythonnet/pythonnet`
 
-3. nuget:
+* nuget:
 
 [TODO] (https://github.com/pythonnet/pythonnet/issues/165)
 
-4. WinPython:
+* WinPython:
 
 https://winpython.github.io/
 
-5. conda (Anaconda):
+* conda (Anaconda):
 
 [TODO](https://github.com/pythonnet/pythonnet/issues/210)
 
@@ -28,13 +28,13 @@ https://winpython.github.io/
 
 https://anaconda.org/pythonnet/pythonnet
 
-6. chocolatey:
+* chocolatey:
 
 `choco install pythonnet -pre`
 
 https://chocolatey.org/packages/pythonnet
 
-7. Unofficial Windows Binaries for Python Extension Packages:
+* Unofficial Windows Binaries for Python Extension Packages:
 
 http://www.lfd.uci.edu/~gohlke/pythonlibs/#pythonnet
 
