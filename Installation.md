@@ -2,6 +2,8 @@
 
 `pip install pythonnet`
 
+https://pypi.python.org/pypi/pythonnet
+
 2. Github:
 
 `pip install git+https://github.com/pythonnet/pythonnet`
