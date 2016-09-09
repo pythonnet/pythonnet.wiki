@@ -10,6 +10,9 @@ This home page just contains links to the following articles:
 
 4. Projects using pythonnet.
 
-5. Tutorial.
+5. Tutorials: 
+ 
+ [short] (https://github.com/pythonnet/pythonnet/blob/master/README.md), 
+ [extended] (http://pythonnet.github.io/readme.html).
 
 6. Development setup.
