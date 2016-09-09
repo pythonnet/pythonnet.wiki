@@ -12,15 +12,13 @@ This home page just contains links to the following articles:
 
 5. Tutorials: 
  
- [short] (https://github.com/pythonnet/pythonnet/blob/master/README.md), 
- [extended] (http://pythonnet.github.io/readme.html).
+     [short] (https://github.com/pythonnet/pythonnet/blob/master/README.md), 
+     [extended] (http://pythonnet.github.io/readme.html).
 
 6. Development setup.
 
 7. Using pythonnet with F# successfully:
-
-[a] (http://www.andrewmolney.name/category/2015/11/15/fsharp-pythonnet.html)
-
-[b] (https://yaaf.de/blog/post/2016-05-28/Having%20Fun%20with%20Computation%20Expressions).
+     [a] (http://www.andrewmolney.name/category/2015/11/15/fsharp-pythonnet.html)
+     [b] (https://yaaf.de/blog/post/2016-05-28/Having%20Fun%20with%20Computation%20Expressions)
 
 8. Related projects.
