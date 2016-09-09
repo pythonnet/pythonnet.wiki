@@ -8,7 +8,7 @@ This home page just contains links to the following articles:
 
 3. [Troubleshooting on Windows](https://github.com/pythonnet/pythonnet/wiki/pythonnet-troubleshooting-wiki-on-Windows).
 
-4. Projects using pythonnet.
+4. [Projects using pythonnet](https://github.com/pythonnet/pythonnet/wiki/Projects-using-pythonnet).
 
 5. Tutorials: 
  
