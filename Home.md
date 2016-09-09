@@ -16,3 +16,5 @@ This home page just contains links to the following articles:
  [extended] (http://pythonnet.github.io/readme.html).
 
 6. Development setup.
+
+7. Using pythonnet with F# successfully.
