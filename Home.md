@@ -21,3 +21,5 @@ This home page just contains links to the following articles:
   - [Having Fun with Computation Expressions] (https://yaaf.de/blog/post/2016-05-28/Having%20Fun%20with%20Computation%20Expressions)
 
 8. Related projects
+
+9. Ideas to implement
