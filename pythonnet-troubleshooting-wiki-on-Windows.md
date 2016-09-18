@@ -16,9 +16,11 @@ https://github.com/pythonnet/pythonnet/tree/master
 
 Note that you need to have pip, six, wheel, setuptools installed. Also Windows SDK or Visual Studio (at least free version) need to be installed, since build process locates and uses `msbuild.exe` and `mt.exe`.
 
-RGiesecke.DllExport does not support non English ILdasm generated IL file.
-You can inspect RGiesecke.DllExport with ilspy fixed it.
-Find and change "// Code" to you system language it in RGiesecke.DllExport.Parsing.Actions.DeleteExportAttributeParserAction.Execute
+`RGiesecke.DllExport` from [Unmanaged Exports](https://www.nuget.org/packages/UnmanagedExports) does not support non-English ILdasm generated IL file. You can inspect `RGiesecke.DllExport` with [ILSPY](http://ilspy.net/) to fix it. Find and change "// Code" to you system language it in `RGiesecke.DllExport.Parsing.Actions.DeleteExportAttributeParserAction.Execute`:
+
+https://github.com/3F/DllExport/blob/master/RGiesecke.DllExport/Parsing/Actions/DeleteExportAttributeParserAction.cs#L17
+
+Alternative solution is just to change system language to English before building `clrmodule` project.
 
 ### 1. Build in Visual Studio
 
