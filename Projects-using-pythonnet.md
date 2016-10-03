@@ -1,12 +1,13 @@
-C# magic for Jupyter notebooks (integrated into pythonnet since 2016):
+* C# magic for Jupyter notebooks (integrated into pythonnet since 2016):
 
 http://www.xavierdupre.fr/blog/2014-09-20_nojs.html
+
 https://github.com/pythonnet/clrmagic
 
-WPF and WinForms applications using pythonnet:
+* WPF and WinForms applications using pythonnet:
 
 http://kozyarchuk.blogspot.com/2015/03/winforms-with-python-by-kozyarchuk.html
 
-pywebview (A lightweight cross-platform native wrapper around a webview component that allows to display HTML content in its own dedicated window):
+* pywebview (A lightweight cross-platform native wrapper around a webview component that allows to display HTML content in its own dedicated window):
 
 https://github.com/r0x0r/pywebview
