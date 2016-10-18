@@ -8,7 +8,7 @@ Pythonnet consists of 2 DLLs: clr.pyd and Python.Runtime.dll, first DLL is used 
 
 ## From PYPI
 
-`pip install pythonnet [--pre]` (--pre gets the latest development build uploaded to PyPI)
+`pip install pythonnet [--pre] -U` (--pre gets the latest development build uploaded to PyPI)
 
 ## Built from master branch on github
 
