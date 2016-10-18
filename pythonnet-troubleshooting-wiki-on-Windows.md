@@ -84,7 +84,9 @@ https://pythonnet.github.io/readme.html
 
 # Assembly binding errors
 
-When using .NET DLLs from pythonnet, analyze assembly binding errors using Fuslogvw.exe.
+When using .NET DLLs from pythonnet, analyze assembly binding errors using [fuslogvw.exe](https://msdn.microsoft.com/en-us/library/e74a18c4.aspx).
+
+When not sure about namespaces in the DLL, then use [ILSPY](http://ilspy.net/) for this purpose.
 
 # Check history
 
