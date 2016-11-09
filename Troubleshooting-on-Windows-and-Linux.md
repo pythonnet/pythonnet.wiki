@@ -1,10 +1,10 @@
-Welcome to the pythonnet troubleshooting wiki on Windows!
+Welcome to the pythonnet troubleshooting wiki on Windows and Linux!
 
 If you get errors first things to check
 
 # Latest pythonnet is installed
 
-Pythonnet consists of 2 DLLs: clr.pyd and Python.Runtime.dll, first DLL is used to embed .NET in CPython with `import clr` statement and second DLL is used to embed CPython in .NET.
+Pythonnet consists of 2 DLLs: clr.pyd (clr.so or clr.dylib on Linux and OSX) and Python.Runtime.dll, first DLL is used to embed .NET in CPython with `import clr` statement and second DLL is used to embed CPython in .NET.
 
 ## From PYPI
 
