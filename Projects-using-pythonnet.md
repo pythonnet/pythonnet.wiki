@@ -12,5 +12,8 @@ http://kozyarchuk.blogspot.com/2015/03/winforms-with-python-by-kozyarchuk.html
 
 https://github.com/r0x0r/pywebview
 
-* SanConsole with Python support:
+* SadConsole with Python support:
 https://www.reddit.com/r/sadconsole/comments/5nlwfn/sadconsole_running_in_python/
+
+* QuantConnect Lean Python API:
+https://www.nuget.org/packages/QuantConnect.pythonnet/
