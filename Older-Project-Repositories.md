@@ -1,4 +1,4 @@
-Repositories that where used before history of the git repo started:
+Repositories that were used before history of the git repo started:
 
 https://sourceforge.net/projects/peachfuzz/files/OldFiles/
 
