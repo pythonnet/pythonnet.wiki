@@ -63,6 +63,10 @@ Make sure that all 3 WinForms demos are showing without errors:
 * `splitter.py`
 * `wordpad.py`
 
+# nPython.exe console apps works
+
+nPython.exe shows an example of embedding CPython runtime in C# application using pythonnet.
+
 # Tests passing
 
 Make sure that all Python tests are passing locally by running this command 
