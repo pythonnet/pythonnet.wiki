@@ -19,3 +19,7 @@ https://www.reddit.com/r/sadconsole/comments/5nlwfn/sadconsole_running_in_python
 * QuantConnect Lean Python API:
 
 https://www.nuget.org/packages/QuantConnect.pythonnet/
+
+* pySMS (Python based website automation toolset):
+
+https://github.com/IanDoarn/pySMS
