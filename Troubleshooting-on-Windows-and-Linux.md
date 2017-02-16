@@ -24,13 +24,13 @@ Alternative solution is just to change system language to English before buildin
 
 ### 1. Build in Visual Studio
 
-The correct set of compilation symbols are selected with UCS2 (UCS4 for Mono), x86 or x64 build of CPython and Python version flag (PYTHON27..PYTHON35).
+The correct set of compilation symbols are selected with UCS2 (UCS4 for Mono), x86 or x64 build of CPython and Python version flag (PYTHON2..PYTHON3, PYTHON27..PYTHON36).
 
 Copy clr.pyd and Python.Runtime.DLL to `PYTHONFOLDER\Lib\site-packages\` or include their location path to search paths 
 ### 2. Build and install from command-line
 
 if GIT is installed:
-`pip install git+https://github.com/pythonnet/pythonnet -U`
+`pip install git+https://github.com/pythonnet/pythonnet -U --force`
 
 or from local pythonnet source directory:
 `python.exe setup.py bdist_wheel`
@@ -38,9 +38,7 @@ at runtime or with environment variables.
 
 And install this wheel: 
 
-`pip install dist/*.whl`
-
-Where `*.whl` is name of wheel in dist directory, that depends on Python version.
+`pip install --no-index --find-links=.\dist\ pythonnet`
 
 Note that `pip install wheel` is requirement for building wheels. 
 
@@ -69,8 +67,9 @@ nPython.exe shows an example of embedding CPython runtime in C# application usin
 
 # Tests passing
 
-Make sure that all Python tests are passing locally by running this command 
-`python pythonnet\src\tests\runtests.py`. 
+Make sure that all Python tests are passing locally by running these commands:
+`pip install pytest`
+`python -m pytest`. 
 
 Note that Python.Test.dll needs to be copied to `PYTHONFOLDER\Lib\site-packages\`. 
 
