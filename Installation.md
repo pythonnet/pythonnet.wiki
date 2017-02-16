@@ -22,8 +22,6 @@ https://winpython.github.io/
 
 * conda (Anaconda):
 
-[TODO](https://github.com/pythonnet/pythonnet/issues/210)
-
 pip install -i https://pypi.anaconda.org/pythonnet/simple pythonnet
 
 conda install -c pythonnet pythonnet
