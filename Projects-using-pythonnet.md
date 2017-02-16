@@ -23,3 +23,6 @@ https://www.nuget.org/packages/QuantConnect.pythonnet/
 * pySMS (Python based website automation toolset):
 
 https://github.com/IanDoarn/pySMS
+
+* MatMRI/PyMRI, library for communication with Magnetic Resonance Imaging (MRI) systems: 
+http://www.proteus-mrighifu.net/matmri.html
