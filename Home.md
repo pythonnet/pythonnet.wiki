@@ -12,7 +12,7 @@ This home page just contains links to the following articles:
 
 5. Tutorials:
   - [short] (https://github.com/pythonnet/pythonnet/blob/master/README.md) 
-  - [extended] (http://pythonnet.github.io/readme.html)
+  - [extended] (http://pythonnet.github.io)
 
 6. [Development setup] (https://github.com/pythonnet/pythonnet/wiki/Development-setup)
 
