@@ -14,7 +14,7 @@ Pythonnet consists of 2 DLLs: clr.pyd (clr.so or clr.dylib on Linux and OSX) and
 
 https://github.com/pythonnet/pythonnet/tree/master
 
-Note that you need to have pip, six, wheel, setuptools installed. Also Windows SDK or Visual Studio (at least free version) need to be installed, since build process locates and uses `msbuild.exe` and `mt.exe`.
+Note that you need to have pip, wheel, setuptools installed. Also Windows SDK or Visual Studio (at least free version) need to be installed, since build process locates and uses `msbuild.exe` and `mt.exe`.
 
 `RGiesecke.DllExport` from [Unmanaged Exports](https://www.nuget.org/packages/UnmanagedExports) does not support non-English ILdasm generated IL file. You can inspect `RGiesecke.DllExport` with [ILSPY](http://ilspy.net/) to fix it. Find and change "// Code" to you system language it in `RGiesecke.DllExport.Parsing.Actions.DeleteExportAttributeParserAction.Execute`:
 
