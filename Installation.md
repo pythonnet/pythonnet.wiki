@@ -18,7 +18,13 @@ https://hub.docker.com/r/pythonnet/pythonnet/tags/
 
 * nuget:
 
-[TODO] (https://github.com/pythonnet/pythonnet/issues/165)
+https://www.nuget.org/packages/pythonnet/2.3.0-py27-dotnet
+https://www.nuget.org/packages/pythonnet/2.3.0-py35-dotnet
+
+https://www.nuget.org/packages/pythonnet_py27_dotnet/
+https://www.nuget.org/packages/pythonnet_py35_dotnet/
+
+[progress] (https://github.com/pythonnet/pythonnet/issues/165)
 
 * WinPython:
 
