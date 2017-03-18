@@ -33,3 +33,7 @@ http://www.proteus-mrighifu.net/matmri.html
 * Toga GUI toolkit for Python from PyBee (BeeWare) project:
 
 https://github.com/pybee/toga/tree/master/src/winforms
+
+* DSPACE embedded control and software:
+
+https://www.dspace.com/support/patches/TASC/PAPI/HIL_API_Python_XIL_API_PythonNET_MigrationGuide.pdf
