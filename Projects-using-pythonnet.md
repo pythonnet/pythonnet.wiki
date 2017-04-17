@@ -8,6 +8,11 @@ https://github.com/pythonnet/clrmagic
 
 http://kozyarchuk.blogspot.com/2015/03/winforms-with-python-by-kozyarchuk.html
 
+http://kozyarchuk.blogspot.com/2015/03/testing-winforms-with-python.html
+
+http://pyvideo.org/pygotham-2015/writing-winforms-and-wpf-applications-in-python.html
+
+
 * pywebview (A lightweight cross-platform native wrapper around a webview component that allows to display HTML content in its own dedicated window):
 
 https://github.com/r0x0r/pywebview
