@@ -6,7 +6,7 @@ https://pypi.python.org/pypi/pythonnet
 
 Wheels on Windows are available.
 
-TODO: [Manylinux Wheels] (https://github.com/pythonnet/pythonnet/issues/258).
+TODO: [Manylinux Wheels](https://github.com/pythonnet/pythonnet/issues/258).
 
 * Github:
 
@@ -24,7 +24,7 @@ https://www.nuget.org/packages/pythonnet/2.3.0-py35-dotnet
 https://www.nuget.org/packages/pythonnet_py27_dotnet/
 https://www.nuget.org/packages/pythonnet_py35_dotnet/
 
-[progress] (https://github.com/pythonnet/pythonnet/issues/165)
+[progress](https://github.com/pythonnet/pythonnet/issues/165)
 
 * WinPython:
 
