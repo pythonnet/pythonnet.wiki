@@ -11,14 +11,14 @@ This home page just contains links to the following articles:
 4. [Projects using Python.NET](https://github.com/pythonnet/pythonnet/wiki/Projects-using-pythonnet)
 
 5. Tutorials:
-  - [short] (https://github.com/pythonnet/pythonnet/blob/master/README.md) 
-  - [extended] (http://pythonnet.github.io)
+  - [short](https://github.com/pythonnet/pythonnet/blob/master/README.md) 
+  - [extended](http://pythonnet.github.io)
 
-6. [Development setup] (https://github.com/pythonnet/pythonnet/wiki/Development-setup)
+6. [Development setup](https://github.com/pythonnet/pythonnet/wiki/Development-setup)
 
 7. Using Python.NET with F#:
-  - [Calling NLTK from F# Using PythonNet] (http://www.andrewmolney.name/category/2015/11/15/fsharp-pythonnet.html)
-  - [Having Fun with Computation Expressions] (https://yaaf.de/blog/post/2016-05-28/Having%20Fun%20with%20Computation%20Expressions)
+  - [Calling NLTK from F# Using PythonNet](http://www.andrewmolney.name/category/2015/11/15/fsharp-pythonnet.html)
+  - [Having Fun with Computation Expressions](https://yaaf.de/blog/post/2016-05-28/Having%20Fun%20with%20Computation%20Expressions)
 
 8. Related projects
 
