@@ -43,6 +43,11 @@ And install this wheel:
 
 Note that `pip install wheel` is requirement for building wheels. 
 
+To install on Linux some dependencies are required such as:
+-Mono
+-clang
+-glib
+
 # CPython 2.7-3.5 installed 
 
 Installed CPython is reachable by %PATH% or %PYTHONHOME% environment variables.
