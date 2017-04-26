@@ -44,9 +44,9 @@ And install this wheel:
 Note that `pip install wheel` is requirement for building wheels. 
 
 To install on Linux some dependencies are required such as:
-* Mono
-* clang
-* glib
+* Mono-complete (http://www.mono-project.com/docs/getting-started/install/linux/)
+* clang (`sudo apt-get install clang`)
+* glib (`sudo apt-get install libglib2.0-dev`)
 
 # CPython 2.7-3.5 installed 
 
