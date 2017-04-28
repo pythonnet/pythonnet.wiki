@@ -12,6 +12,9 @@ TODO: [Manylinux Wheels](https://github.com/pythonnet/pythonnet/issues/258).
 
 `pip install git+https://github.com/pythonnet/pythonnet`
 
+or from pull requests, e.g.:
+
+`pip install git+https://github.com/yagweb/pythonnet@add_scope`
 * Binaries from master or pull requests:
 
 https://ci.appveyor.com/project/pythonnet/pythonnet/branch/master
