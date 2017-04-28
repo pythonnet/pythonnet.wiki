@@ -12,6 +12,12 @@ TODO: [Manylinux Wheels](https://github.com/pythonnet/pythonnet/issues/258).
 
 `pip install git+https://github.com/pythonnet/pythonnet`
 
+* Binaries from master or pull requests:
+
+https://ci.appveyor.com/project/pythonnet/pythonnet/branch/master
+
+Select job name -> artifacts
+
 * Docker:
 
 https://hub.docker.com/r/pythonnet/pythonnet/tags/
@@ -38,7 +44,7 @@ conda install -c pythonnet pythonnet
 
 https://anaconda.org/pythonnet/pythonnet
 
-* chocolatey:
+* chocolatey (only Python 2.7, x86):
 
 `choco install pythonnet -pre`
 
