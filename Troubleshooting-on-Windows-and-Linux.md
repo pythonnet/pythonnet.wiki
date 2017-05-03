@@ -85,11 +85,13 @@ You can also run `NUnit` tests for embedding CPython in .NET using `Python.Embed
 
 https://pythonnet.github.io/readme.html
 
-# `clr.AddReference("Assembly_Name")` works by looking at "Assembly_Name" without ".DLL"
+# Importing and adding references to .NET assemblies from Python:
 
-# Add path of .NET assembly "Assembly_Name" to `sys.path` before using it from Python.
+`clr.AddReference("Assembly_Name")` works by looking at "Assembly_Name" without ".DLL"
 
-# `import Namespace_In_CLR` works by importing the .NET namespace "Namespace_In_CLR" in assembly "Assembly_Name", which can be different!
+Add path of .NET assembly "Assembly_Name" to `sys.path` before using it from Python.
+
+`import Namespace_In_CLR` works by importing the .NET namespace "Namespace_In_CLR" in assembly "Assembly_Name", which can be different!
 
 # Report back
 
