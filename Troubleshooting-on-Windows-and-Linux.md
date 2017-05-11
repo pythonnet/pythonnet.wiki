@@ -48,7 +48,7 @@ To install on Linux some dependencies are required such as:
 * clang (`sudo apt-get install clang`)
 * glib (`sudo apt-get install libglib2.0-dev`)
 
-# CPython 2.7-3.5 installed 
+# CPython 2.7-3.6 installed 
 
 Installed CPython is reachable by %PATH% or %PYTHONHOME% environment variables.
 
