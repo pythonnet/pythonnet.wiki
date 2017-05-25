@@ -41,6 +41,10 @@ https://github.com/MSLNZ/msl-loadlib
 
 https://github.com/pybee/toga/tree/master/src/winforms
 
+* DWSIM open-source process simulator written in VB.NET:
+
+https://github.com/DanWBR/dwsim4/blob/master/DWSIM.UnitOperations/Unit%20Operations/PythonScriptUO.vb
+
 * DSPACE embedded control and software:
 
 https://www.dspace.com/support/patches/TASC/PAPI/HIL_API_Python_XIL_API_PythonNET_MigrationGuide.pdf
