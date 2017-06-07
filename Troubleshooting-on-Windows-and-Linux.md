@@ -93,6 +93,10 @@ Add path of .NET assembly "Assembly_Name" to `sys.path` before using it from Pyt
 
 `import Namespace_In_CLR` works by importing the .NET namespace "Namespace_In_CLR" in assembly "Assembly_Name", which can be different!
 
+# Common errors
+
+System.BadImageFormatException: 'Could not load file or assembly 'Python.Runtime...' - mismatch of architecture (x86, x64) between Python and .NET.
+
 # Report back
 
 * Report wrong result or exception and traceback
