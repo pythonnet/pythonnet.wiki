@@ -1,12 +1,12 @@
-0. Attach mixed-mode cross-language debugger (Python, Managed, Native) to pythonnet:
+1. Attach mixed-mode cross-language debugger (Python, Managed, Native) to pythonnet:
 
 switch to DEBUG=1
 
-1. Attach Python debugger engine to Python code embedded with pythonnet:
+2. Attach Python debugger engine to Python code embedded with pythonnet:
 
 switch to DEBUG=2
 
-2. Attach Python remote debugger (ptvsd) to Python code embedded with pythonnet: 
+3. Attach Python remote debugger (ptvsd) to Python code embedded with pythonnet: 
 
 switch to DEBUG=3
 
