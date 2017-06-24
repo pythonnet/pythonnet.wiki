@@ -1,6 +1,14 @@
+0. Attach mixed-mode cross-language debugger (Python, Managed, Native) to pythonnet:
+
+switch to DEBUG=1
+
 1. Attach Python debugger engine to Python code embedded with pythonnet:
 
-2. Attach 
+switch to DEBUG=2
+
+2. Attach Python remote debugger (ptvsd) to Python code embedded with pythonnet: 
+
+switch to DEBUG=3
 
 
 
@@ -51,17 +59,17 @@ namespace mixedmode
 `mixedmode.py`
 
 ```python
-DEBUG=2 # 0 - mixed-mode cross-language debugger
-        # 1 - attach Python debugger
-        # 2 - ptvsd remote debugging
+DEBUG=2 # 1 - mixed-mode cross-language debugger
+        # 2 - attach Python debugger
+        # 3 - ptvsd remote debugging
 
-if DEBUG==1:
+if DEBUG==2:
     import sys
     import time
     while not sys.gettrace():
         time.sleep(0.1)
 
-elif DEBUG==2:
+elif DEBUG==3:
     import ptvsd
     ptvsd.enable_attach('clr')
     ptvsd.wait_for_attach()
