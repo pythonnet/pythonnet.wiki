@@ -48,3 +48,5 @@ https://github.com/DanWBR/dwsim4/blob/master/DWSIM.UnitOperations/Unit%20Operati
 * DSPACE embedded control and software:
 
 https://www.dspace.com/support/patches/TASC/PAPI/HIL_API_Python_XIL_API_PythonNET_MigrationGuide.pdf
+
+* Machine learning and AI platform: http://useaible.com/
