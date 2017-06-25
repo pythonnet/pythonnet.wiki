@@ -11,6 +11,9 @@ Important pre-requisites:
 
 * Python.NET 2.3.0+ is tested for these 3 scenarios 
 
+
+
+
 1. Attach mixed-mode cross-language debugger (Python, Managed, Native) to pythonnet:
 
 switch to DEBUG=1
