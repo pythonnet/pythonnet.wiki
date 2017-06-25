@@ -13,6 +13,8 @@ switch to DEBUG=1
 
 switch to DEBUG=2
 
+![](http://i.imgur.com/425y5JB.gif)
+
 3. Attach Python remote debugger (ptvsd) to Python code embedded with pythonnet: 
 
 switch to DEBUG=3
