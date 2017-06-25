@@ -20,6 +20,6 @@ This home page just contains links to the following articles:
   - [Calling NLTK from F# Using PythonNet](http://www.andrewmolney.name/category/2015/11/15/fsharp-pythonnet.html)
   - [Having Fun with Computation Expressions](https://yaaf.de/blog/post/2016-05-28/Having%20Fun%20with%20Computation%20Expressions)
 
-8. Related projects
+8. [Debugging scenarios with Python.NET and Visual Studio (PTVS)](https://github.com/pythonnet/pythonnet/wiki/Various-debugging-scenarios-of-embedded-CPython)
 
-9. Ideas to implement
+9. Related projects
