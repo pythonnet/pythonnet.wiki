@@ -15,19 +15,19 @@ Important pre-requisites:
 
 1. Attach mixed-mode cross-language debugger (Python, Managed, Native) to pythonnet:
 
-switch to DEBUG=1
+switch to `DEBUG=1`
 
 ![](http://i.imgur.com/5mz0cWw.gif)
 
 2. Attach Python debugger engine to Python code embedded with pythonnet:
 
-switch to DEBUG=2
+switch to `DEBUG=2`
 
 ![](http://i.imgur.com/425y5JB.gif)
 
 3. Attach Python remote debugger (ptvsd) to Python code embedded with pythonnet: 
 
-switch to DEBUG=3
+switch to `DEBUG=3`
 
 
 
