@@ -7,6 +7,8 @@ https://docs.microsoft.com/en-us/visualstudio/python/debugging-cross-platform-re
 
 switch to DEBUG=1
 
+https://media.giphy.com/media/3o7btW46tJlhZGKyli/giphy.gif
+
 2. Attach Python debugger engine to Python code embedded with pythonnet:
 
 switch to DEBUG=2
