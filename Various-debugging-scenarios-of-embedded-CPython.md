@@ -1,4 +1,4 @@
-Based on 2 articles from PTVS docs:
+These 3 debugging scenarios below are based on 2 articles from PTVS docs:
 
 https://docs.microsoft.com/en-us/visualstudio/python/debugging-mixed-mode
 https://docs.microsoft.com/en-us/visualstudio/python/debugging-cross-platform-remote
