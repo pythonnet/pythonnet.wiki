@@ -7,7 +7,7 @@ https://docs.microsoft.com/en-us/visualstudio/python/debugging-cross-platform-re
 
 switch to DEBUG=1
 
-[[ https://media.giphy.com/media/3o7btW46tJlhZGKyli/giphy.gif | height = 200px]]
+[[ https://media.giphy.com/media/3o7btW46tJlhZGKyli/giphy.gif | height = 600px]]
 
 2. Attach Python debugger engine to Python code embedded with pythonnet:
 
