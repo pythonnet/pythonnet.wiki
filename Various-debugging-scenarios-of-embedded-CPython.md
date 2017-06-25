@@ -3,6 +3,14 @@ These 3 debugging scenarios below are based on 2 articles from PTVS docs:
 https://docs.microsoft.com/en-us/visualstudio/python/debugging-mixed-mode
 https://docs.microsoft.com/en-us/visualstudio/python/debugging-cross-platform-remote
 
+Important pre-requisites:
+
+* Install CPython with debugging symbols and binaries, like described in PTVS docs
+
+* Enable native code debugging in Visual Studio project settings
+
+* Python.NET 2.3.0+ is tested for these 3 scenarios 
+
 1. Attach mixed-mode cross-language debugger (Python, Managed, Native) to pythonnet:
 
 switch to DEBUG=1
