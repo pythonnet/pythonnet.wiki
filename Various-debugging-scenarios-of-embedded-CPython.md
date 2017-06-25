@@ -1,3 +1,8 @@
+Based on 2 articles from PTVS docs:
+
+https://docs.microsoft.com/en-us/visualstudio/python/debugging-mixed-mode
+https://docs.microsoft.com/en-us/visualstudio/python/debugging-cross-platform-remote
+
 1. Attach mixed-mode cross-language debugger (Python, Managed, Native) to pythonnet:
 
 switch to DEBUG=1
