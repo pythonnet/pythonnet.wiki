@@ -9,13 +9,14 @@ Important pre-requisites:
 
 * Enable native code debugging in Visual Studio project settings
 
-* Python.NET 2.3.0+ and Visual Studio 2017, Python 3.5+ are tested for these 3 scenarios 
+* Python.NET 2.3.0+ and Visual Studio 2017, ptvsd 3.1.0+,  Python 3.5+ are tested for these 3 scenarios 
 
 
 
 1. Attach mixed-mode cross-language debugger (Python, Managed, Native) to pythonnet:
 
-switch to `DEBUG=1`
+* switch to `DEBUG=1`
+* uncomment the line `AttachDebugger()`
 
 ![](http://i.imgur.com/5mz0cWw.gif)
 
