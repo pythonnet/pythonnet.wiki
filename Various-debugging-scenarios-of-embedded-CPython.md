@@ -15,22 +15,26 @@ Important pre-requisites:
 
 1. Attach mixed-mode cross-language debugger (Python, Managed, Native) to pythonnet:
 
-* switch to `DEBUG=1`
-* uncomment the line `AttachDebugger()`
+* switch to `DEBUG=1`.
+* uncomment the line `AttachDebugger()` and recompile.
+* select Managed (4.0+) + Native + Python debug engines manually.
 
 ![](http://i.imgur.com/5mz0cWw.gif)
 
 2. Attach Python debugger engine to Python code embedded with pythonnet:
 
-switch to `DEBUG=2`
+* switch to `DEBUG=2`.
+* comment out the line `AttachDebugger()` and recompile.
+* select Python debug engine manually.
 
 ![](http://i.imgur.com/425y5JB.gif)
 
 3. Attach Python remote debugger (ptvsd) to Python code embedded with pythonnet: 
 
-switch to `DEBUG=3`
-
-
+* switch to `DEBUG=3`.
+* comment out the line `AttachDebugger()` and recompile.
+* Select Python Remote Debugging option (ptvsd).
+* Specify transport string tcp://localhost@clr:5678
 
 
 `Program.cs`
