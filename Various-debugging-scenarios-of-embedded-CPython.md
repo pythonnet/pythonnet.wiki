@@ -33,8 +33,8 @@ Important pre-requisites:
 
 * switch to `DEBUG=3`.
 * comment out the line `AttachDebugger()` and recompile.
-* Select Python Remote Debugging option (ptvsd).
-* Specify transport string tcp://localhost@clr:5678
+* Select Python Remote Debugging option (ptvsd) in Connection Type.
+* Specify transport string in Connection target: `tcp://localhost@clr:5678`
 
 
 `Program.cs`
