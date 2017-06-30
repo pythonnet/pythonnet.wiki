@@ -50,3 +50,5 @@ https://github.com/DanWBR/dwsim4/blob/master/DWSIM.UnitOperations/Unit%20Operati
 https://www.dspace.com/support/patches/TASC/PAPI/HIL_API_Python_XIL_API_PythonNET_MigrationGuide.pdf
 
 * Machine learning and AI platform: http://useaible.com/
+
+* OSISOFT: https://pisquare.osisoft.com/people/rborges/blog/2016/08/01/pi-and-python-pithon
