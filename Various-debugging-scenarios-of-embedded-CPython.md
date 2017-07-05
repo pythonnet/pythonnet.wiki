@@ -85,6 +85,8 @@ DEBUG=2 # 1 - mixed-mode cross-language debugger
         # 2 - attach Python debugger
         # 3 - ptvsd remote debugging
 
+import clr
+
 if DEBUG==2:
     import sys
     import time
