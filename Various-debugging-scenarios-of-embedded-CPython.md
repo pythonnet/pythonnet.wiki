@@ -55,12 +55,12 @@ namespace mixedmode
             dynamic res;
             using (Py.GIL()) {
                 Console.WriteLine("embedded Python engine");
-                dynamic sys = Py.Import("sys");
-                Console.WriteLine("import Python sys module");
-                sys.path.append(@"C:\Users\denis\Dropbox\pythonnet");
                 dynamic pymod = Py.Import("mixedmode");
                 Console.WriteLine("Imported testing module");
-                //AttachDebugger(); // enable this for mixed-mode debugging
+                if ((int)pymod.DEBUG == 1)
+                {
+                    AttachDebugger(); // enable this for mixed-mode debugging
+                }
                 res = pymod.pyfunc();
             }
             Console.WriteLine(res);
