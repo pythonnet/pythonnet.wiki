@@ -97,6 +97,8 @@ Add path of .NET assembly "Assembly_Name" to `sys.path` before using it from Pyt
 
 System.BadImageFormatException: 'Could not load file or assembly 'Python.Runtime...' - mismatch of architecture (x86, x64) between Python and .NET.
 
+"Unable to load DLL pythonXX": CPython is not installed, or not registered in `%PATH%` and `%PYTHONHOME%` environment variables. Alternatively set `PythonEngine.PythonHome` property before initializing Python runtime.
+
 # Report back
 
 * Report wrong result or exception and traceback
