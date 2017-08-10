@@ -6,7 +6,7 @@ This home page just contains links to the following articles:
 
 2. [FAQ on StackOverflow](http://stackoverflow.com/questions/tagged/python.net?sort=votes)
 
-3. [Troubleshooting on Windows and Linux](https://github.com/pythonnet/pythonnet/wiki/Troubleshooting-on-Windows,-Linux,-and-OSX)
+3. [Troubleshooting on Windows, Linux, and OSX](https://github.com/pythonnet/pythonnet/wiki/Troubleshooting-on-Windows,-Linux,-and-OSX)
 
 4. [Projects using Python.NET](https://github.com/pythonnet/pythonnet/wiki/Projects-using-pythonnet)
 
