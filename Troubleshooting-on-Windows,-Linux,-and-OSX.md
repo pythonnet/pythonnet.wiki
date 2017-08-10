@@ -130,12 +130,14 @@ https://github.com/pythonnet/pythonnet/issues
 
 # OSX Notes:
 
-Please review these issues with common pitfalls:
+Please review these issues with common pitfalls on Mac OSX:
 
 https://github.com/pythonnet/pythonnet/issues/525
 https://github.com/pythonnet/pythonnet/issues/465
 https://github.com/pythonnet/pythonnet/issues/392
 https://github.com/pythonnet/pythonnet/issues/120
+
+Installation instructions:
 
 * `brew install pkg-config`
 * `brew install glib --universal`
