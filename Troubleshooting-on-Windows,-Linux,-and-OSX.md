@@ -145,7 +145,9 @@ Installation instructions:
 * Set `PKG_CONFIG_PATH=/Library/Frameworks/Mono.framework/Versions/?.?.?/lib/pkgconfig`
 * Manually add a symbolic link to the respective mono folder:
 `/usr/local/your_python_path_here/lib`
+
 └─ $ `ln -s /Library/Frameworks/Mono.framework/Versions/Current/lib/mono`
+
 * `export DYLD_LIBRARY_PATH=/Library/Frameworks/Mono.framework/Versions/Current/lib`
 * USE_OSX_FRAMEWORKS=0 ARCHFLAGS="-arch x86_64" pip install git+https:\\github.com\pythonnet\pythonnet
 
