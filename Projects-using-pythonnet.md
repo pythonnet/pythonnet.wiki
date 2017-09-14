@@ -51,4 +51,10 @@ https://www.dspace.com/support/patches/TASC/PAPI/HIL_API_Python_XIL_API_PythonNE
 
 * Machine learning and AI platform: http://useaible.com/
 
+* Machine learning using Keras, tensorflow, and pythonnet:
+
+http://www.cig2017.com/wp-content/uploads/2017/08/paper_55.pdf
+
+https://github.com/LukaszSzulc/Pythonnetkeras
+
 * OSISOFT: https://pisquare.osisoft.com/people/rborges/blog/2016/08/01/pi-and-python-pithon
