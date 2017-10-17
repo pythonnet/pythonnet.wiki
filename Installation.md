@@ -8,7 +8,7 @@ Wheels on Windows are available.
 
 TODO: [Manylinux Wheels](https://github.com/pythonnet/pythonnet/issues/258).
 
-* Github installation from master branch:
+* GitHub installation from master branch:
 
 `pip install git+https://github.com/pythonnet/pythonnet`
 
