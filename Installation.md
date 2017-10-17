@@ -8,14 +8,20 @@ Wheels on Windows are available.
 
 TODO: [Manylinux Wheels](https://github.com/pythonnet/pythonnet/issues/258).
 
-* Github:
+* Github installation from master branch:
 
 `pip install git+https://github.com/pythonnet/pythonnet`
+
+or download the zip archive of master branch and run these commands from unzipped directory:
+
+`python setup.py bdist_wheel --xplat`
+`pip install --no-index --find-links=.\dist\ pythonnet`
 
 or from pull requests, e.g.:
 
 `pip install git+https://github.com/yagweb/pythonnet@add_scope`
-* Binaries from master or pull requests:
+
+* Windows binaries from master or pull requests:
 
 https://ci.appveyor.com/project/pythonnet/pythonnet/branch/master
 
@@ -41,9 +47,9 @@ https://winpython.github.io/
 
 * conda (Anaconda):
 
-pip install -i https://pypi.anaconda.org/pythonnet/simple pythonnet
-
 conda install -c pythonnet pythonnet
+
+pip install -i https://pypi.anaconda.org/pythonnet/simple pythonnet
 
 https://anaconda.org/pythonnet/pythonnet
 
