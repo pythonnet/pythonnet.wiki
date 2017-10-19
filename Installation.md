@@ -15,6 +15,8 @@ TODO: [Manylinux Wheels](https://github.com/pythonnet/pythonnet/issues/258).
 or download the zip archive of master branch and run these commands from unzipped directory:
 
 - `python setup.py bdist_wheel --xplat`
+remove `--xplat` to use Mono on OSX and Linux.
+
 - `pip install --no-index --find-links=.\dist\ pythonnet`
 
 or from pull requests, e.g.:
