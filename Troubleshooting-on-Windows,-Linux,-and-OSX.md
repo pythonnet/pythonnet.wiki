@@ -149,7 +149,7 @@ Installation instructions:
 └─ $ `ln -s /Library/Frameworks/Mono.framework/Versions/Current/lib/mono`
 
 * `export DYLD_LIBRARY_PATH=/Library/Frameworks/Mono.framework/Versions/Current/lib`
-* USE_OSX_FRAMEWORKS=0 ARCHFLAGS="-arch x86_64" pip install git+https:\\github.com\pythonnet\pythonnet
+* `USE_OSX_FRAMEWORKS=0 ARCHFLAGS="-arch x86_64" pip install git+https://github.com/pythonnet/pythonnet`
 
 
 
