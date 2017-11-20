@@ -158,14 +158,28 @@ There are currently (2017-11-20) two options for installing mono on OSX:
 * `USE_OSX_FRAMEWORKS=0 ARCHFLAGS="-arch x86_64" pip install git+https://github.com/pythonnet/pythonnet`
 
 ## Installation instructions for Homebrew-Cask mono-mdk:
-You may need to `tap` the caskroom first. Also to build PythonNET for High Sierra, the latest master branch is required.
+You may need to `tap` the caskroom first.
 
     $ brew update  # update homebrew
     $ brew install pkg-config  # pkg-config is required to build PythonNET
     $ brew tap caskroom/cask  # may not be necessary
     $ brew cask install mono-mdk
+
+To build PythonNET for High Sierra, the latest master branch of PythonNet is required.
+
     $ git clone https://github.com/pythonnet/pythonnet
     $ cd pythonnet/
+
+Find where `mono-2.pc` is on your Mac.
+
     $ locate mono-2.pc  # use the output to set $PKG_CONFIG_PATH and mono version 
+
+Use the location of `mono-2.pc` to replace `{mono version}` to build the Python wheel.
+
     $ PKG_CONFIG_PATH=/Library/Frameworks/Mono.framework/Versions/{mono version}/lib/pkgconfig/ python setup.py bdist_wheel
-    $ pip install --user dist/pythonnet-{pythonnet version}-{cpython version}-{mac version}.whl  # install from dist
+
+Install the `{pythonnet version}` for your `{cpython version}` and `{mac version}` found in the `dist` folder:
+
+    $ pip install --user dist/pythonnet-{pythonnet version}-{cpython version}-{mac version}.whl
+
+_Note_: The `--user` option is only required if installing into OSX system Python. **Omit if using virtual or conda environment!**
