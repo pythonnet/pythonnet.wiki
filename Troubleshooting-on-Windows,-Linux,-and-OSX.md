@@ -133,6 +133,7 @@ https://github.com/pythonnet/pythonnet/issues
 Please review these issues with common pitfalls on Mac OSX:
 
 https://github.com/pythonnet/pythonnet/issues/525
+https://github.com/pythonnet/pythonnet/issues/470
 https://github.com/pythonnet/pythonnet/issues/465
 https://github.com/pythonnet/pythonnet/issues/392
 https://github.com/pythonnet/pythonnet/issues/120
