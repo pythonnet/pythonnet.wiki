@@ -1,4 +1,4 @@
-Welcome to the pythonnet troubleshooting wiki on Windows and Linux!
+Welcome to the pythonnet troubleshooting wiki on Windows, Linux, and OSX!
 
 If you get errors first things to check
 
@@ -132,13 +132,18 @@ https://github.com/pythonnet/pythonnet/issues
 
 Please review these issues with common pitfalls on Mac OSX:
 
-https://github.com/pythonnet/pythonnet/issues/525
-https://github.com/pythonnet/pythonnet/issues/470
-https://github.com/pythonnet/pythonnet/issues/465
-https://github.com/pythonnet/pythonnet/issues/392
-https://github.com/pythonnet/pythonnet/issues/120
+* [Install pythonnet 2.3.0 on mac #525](../../issues/525)
+* [Can't install pythonnet with Mono 5 #470](../../issues/470)
+* [installing pythonnet on Mac Sierra #465](../../issues/465)
+* [Libraries missing after setup.py install on OSX #392](../../issues/392)
+* [Python.Runtime.dll.config under Mac OSX, Anaconda and brew mono #120
+](../../issues/120)
 
-Installation instructions:
+There are currently (2017-11-20) two options for installing mono on OSX:
+1. [Homebrew formula for building mono-5.0.1.1](http://brewformulas.org/Mono)
+2. [Xamarin Latest Mono Mac Package](http://www.mono-project.com/download/#download-mac) which can also be install using [Homebrew-Cask](https://caskroom.github.io/), just [search for `mono-mdk`](https://caskroom.github.io/search), or [read the Caskroom docs](https://github.com/caskroom/homebrew-cask#learn-more)
+
+## Installation instructions for Homebrew mono formul:
 
 * `brew install pkg-config`
 * `brew install glib --universal`
@@ -152,5 +157,15 @@ Installation instructions:
 * `export DYLD_LIBRARY_PATH=/Library/Frameworks/Mono.framework/Versions/Current/lib`
 * `USE_OSX_FRAMEWORKS=0 ARCHFLAGS="-arch x86_64" pip install git+https://github.com/pythonnet/pythonnet`
 
+## Installation instructions for Homebrew-Cask mono-mdk:
+You may need to `tap` the caskroom first. Also to build PythonNET for High Sierra, the latest master branch is required.
 
-
+    $ brew update  # update homebrew
+    $ brew install pkg-config  # pkg-config is required to build PythonNET
+    $ brew tap caskroom/cask  # may not be necessary
+    $ brew cask install mono-mdk
+    $ git clone https://github.com/pythonnet/pythonnet
+    $ cd pythonnet/
+    $ locate mono-2.pc  # use the output to set $PKG_CONFIG_PATH and mono version 
+    $ PKG_CONFIG_PATH=/Library/Frameworks/Mono.framework/Versions/{mono version}/lib/pkgconfig/ python setup.py bdist_wheel
+    $ pip install --user dist/pythonnet-{pythonnet version}-{cpython version}-{mac version}.whl  # install from dist
