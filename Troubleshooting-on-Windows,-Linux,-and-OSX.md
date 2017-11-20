@@ -143,7 +143,7 @@ There are currently (2017-11-20) two options for installing mono on OSX:
 1. [Homebrew formula for building mono-5.0.1.1](http://brewformulas.org/Mono)
 2. [Xamarin Latest Mono Mac Package](http://www.mono-project.com/download/#download-mac) which can also be install using [Homebrew-Cask](https://caskroom.github.io/), just [search for `mono-mdk`](https://caskroom.github.io/search), or [read the Caskroom docs](https://github.com/caskroom/homebrew-cask#learn-more)
 
-## Installation instructions for Homebrew mono formul:
+## Installation instructions for Homebrew mono formula:
 
 * `brew install pkg-config`
 * `brew install glib --universal`
