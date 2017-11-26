@@ -58,7 +58,7 @@ Pythonnet relies DLR and Hashset only added since CLR 4.0.
 
 # No left-over 
 
-No left-over pythonnet assemblies in CPython folders or in GAC for CLR 2/4.
+No left-over pythonnet assemblies in CPython folders (such as site-packages) or in GAC for CLR 2/4.
 
 # 3 WinForms demos
 
