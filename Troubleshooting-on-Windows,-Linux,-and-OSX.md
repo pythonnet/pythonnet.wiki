@@ -132,12 +132,12 @@ https://github.com/pythonnet/pythonnet/issues
 
 Please review these issues with common pitfalls on Mac OSX:
 
-* [Install pythonnet 2.3.0 on mac #525](../../issues/525)
-* [Can't install pythonnet with Mono 5 #470](../../issues/470)
-* [installing pythonnet on Mac Sierra #465](../../issues/465)
-* [Libraries missing after setup.py install on OSX #392](../../issues/392)
+* [Install pythonnet 2.3.0 on mac #525](../issues/525)
+* [Can't install pythonnet with Mono 5 #470](../issues/470)
+* [installing pythonnet on Mac Sierra #465](../issues/465)
+* [Libraries missing after setup.py install on OSX #392](../issues/392)
 * [Python.Runtime.dll.config under Mac OSX, Anaconda and brew mono #120
-](../../issues/120)
+](../issues/120)
 
 There are currently (2017-11-20) two options for installing mono on OSX:
 1. [Homebrew formula for building mono-5.0.1.1](http://brewformulas.org/Mono)
