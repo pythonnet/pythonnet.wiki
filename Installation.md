@@ -22,7 +22,7 @@ and run these commands from unzipped directory:
 - `python setup.py bdist_wheel --xplat`
 remove `--xplat` to use Mono on OSX and Linux, or to avoid .NET Core builds on Windows.
 
-- `pip install --no-index --find-links=.\dist\ pythonnet`
+- `pip install --no-index --find-links=.\dist\ pythonnet` (Windows, use `/dist/` on Linux)
 
 or from pull requests, e.g.:
 
