@@ -57,3 +57,7 @@ http://www.cig2017.com/wp-content/uploads/2017/08/paper_55.pdf
 https://www.quantconnect.com/forum/discussion/1918/update-python-library-support/p1
 
 * OSISOFT: https://pisquare.osisoft.com/people/rborges/blog/2016/08/01/pi-and-python-pithon
+
+* Powershell integration with pythonnet:
+
+https://github.com/adamdriscoll/snek
