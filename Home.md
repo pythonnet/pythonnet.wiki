@@ -14,7 +14,7 @@ This home page just contains links to the following articles:
   - [short](https://github.com/pythonnet/pythonnet/blob/master/README.md) 
   - [extended](http://pythonnet.github.io)
 
-6. [Development setup](https://github.com/pythonnet/pythonnet/wiki/Development-setup)
+6. [Development Guidelines](https://github.com/pythonnet/pythonnet/wiki/Development-Guidelines)
 
 7. Using Python.NET with F#:
   - [Calling NLTK from F# Using PythonNet](http://www.andrewmolney.name/category/2015/11/15/fsharp-pythonnet.html)
