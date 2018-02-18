@@ -61,3 +61,5 @@ https://www.quantconnect.com/forum/discussion/1918/update-python-library-support
 * Powershell integration with pythonnet:
 
 https://github.com/adamdriscoll/snek
+
+* https://github.com/Microsoft/GraphEngine
