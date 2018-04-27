@@ -33,6 +33,10 @@ Copy clr.pyd and Python.Runtime.DLL to `PYTHONFOLDER\Lib\site-packages\` or incl
 if GIT is installed:
 `pip install git+https://github.com/pythonnet/pythonnet -U --force`
 
+Note that due to this issue `--egg` option is required temporarily:
+
+https://github.com/pythonnet/pythonnet/issues/555
+
 or from local pythonnet source directory:
 `python.exe setup.py bdist_wheel`
 at runtime or with environment variables.
