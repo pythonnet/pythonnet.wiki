@@ -63,3 +63,5 @@ https://www.quantconnect.com/forum/discussion/1918/update-python-library-support
 https://github.com/adamdriscoll/snek
 
 * https://github.com/Microsoft/GraphEngine
+
+* https://github.com/Microsoft/Quantum
