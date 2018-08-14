@@ -85,9 +85,10 @@ Note that Python.Test.dll needs to be copied to `PYTHONFOLDER\Lib\site-packages\
 
 You can also run `NUnit` tests for embedding CPython in .NET using `Python.EmbeddingTest.dll`.
 
-# Read the tutorial
+# Read the tutorials:
 
-https://pythonnet.github.io/readme.html
+https://pythonnet.github.io
+https://github.com/pythonnet/pythonnet/blob/master/README.md
 
 # Importing and adding references to .NET assemblies from Python:
 
