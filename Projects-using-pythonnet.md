@@ -71,3 +71,7 @@ https://github.com/Microsoft/Quantum
 * Unity 3D Game Engine (derivative of Mono runtime):
 
 https://github.com/Unity-Technologies/pythonnet
+
+* Keysight Technologies, electronics test and measurement equipment and software:
+
+https://www.keysight.com/upload/cmc_upload/All/Keysight_DigitalTestApps_Programming_Guide.pdf
