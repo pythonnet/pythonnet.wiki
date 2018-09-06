@@ -62,6 +62,14 @@ https://www.quantconnect.com/forum/discussion/1918/update-python-library-support
 
 https://github.com/adamdriscoll/snek
 
-* https://github.com/Microsoft/GraphEngine
+* Microsoft Graph Engine and its graph query language:
 
-* https://github.com/Microsoft/Quantum
+https://github.com/Microsoft/GraphEngine
+
+* Microsoft Quantum Development Kit
+
+https://github.com/Microsoft/Quantum
+
+* Unity 3D Game Engine (derivative of Mono runtime):
+
+https://github.com/Unity-Technologies/pythonnet
