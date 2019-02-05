@@ -13,6 +13,17 @@ How to prepare pull request for merging to main branch by doing "squash" or "reb
 
 https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request
 
+## Building, installing, and testing locally
+
+These assume the working directory is the root of the repository.
+To build and install to system python on windows, with VS2015:
+- `python setup.py install`
+
+With VS2017:
+- `python setup.py install --xplat`
+
+To run clr tests:
+- `python -m pytest`
 
 ## How to bump version
 
@@ -32,7 +43,7 @@ This will update all relevant and needed `version` strings in the source code. N
 * Debugging (PTVS and PyCharm)
 * Code style and configuring IDE
 * git workflow
-* Testing
+* Testing (embedded tests)
 * Travis CI and Appveyor
 * PYPI Releases
 * Chocolatey and nuget
