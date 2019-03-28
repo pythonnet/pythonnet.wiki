@@ -30,7 +30,9 @@ Copy clr.pyd and Python.Runtime.DLL to `PYTHONFOLDER\Lib\site-packages\` or incl
 
 ### 2. Build and install from command-line
 
-if GIT is installed:
+If you have Visual Studio installed, run Developer Command Prompt for VS as it has all the development paths set up. Otherwise you may experience `RuntimeError: mt.exe could not be found` when trying to install via pip.
+
+If GIT is installed, execute:
 `pip install git+https://github.com/pythonnet/pythonnet -U --force`
 
 Note that due to this issue `--egg` option is required temporarily:
