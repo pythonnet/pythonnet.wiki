@@ -13,7 +13,7 @@ This home page just contains links to the following articles:
 5. Tutorials:
   - [short](https://github.com/pythonnet/pythonnet/blob/master/README.md) 
   - [extended](http://pythonnet.github.io)
-  - [call dynamic library](https://github.com/pythonnet/pythonnet/wiki/How-do-call-dynamic-library)
+  - [Call a dynamic library](https://github.com/pythonnet/pythonnet/wiki/How-to-call-a-dynamic-library)
   - [customizing interop](https://github.com/pythonnet/pythonnet/wiki/Customizing-interop)
 
 6. [Development Guidelines](https://github.com/pythonnet/pythonnet/wiki/Development-Guidelines)
