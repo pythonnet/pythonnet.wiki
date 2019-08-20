@@ -18,3 +18,4 @@
 * [Keysight Technologies](https://www.keysight.com/upload/cmc_upload/All/Keysight_DigitalTestApps_Programming_Guide.pdf), electronics test and measurement equipment and software
 * [Numpy.NET](https://github.com/SciSharp/Numpy.NET) a complete strong typed wrapper of NumPy for .NET 
 * [Python.Included](https://github.com/henon/Python.Included) a Python deployment framework for `pythonnet`
+* [Gradient](https://losttech.software/gradient.html) statically-typed binding for TensorFlow and parts of NumPy.
