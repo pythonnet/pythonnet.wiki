@@ -1,5 +1,5 @@
-# Using pythonnet with Virtual Environments
-This is a simple tutorial on how to use pythonnet with virtual environments, created via [Virtualenv](https://virtualenv.pypa.io/en/latest/), [Virtualenvwrapper](https://virtualenvwrapper.readthedocs.io/en/latest/) or [Anaconda](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html).
+# Using Python.NET with Virtual Environments
+This is a simple tutorial on how to use Python.NET with virtual environments, created via [Virtualenv](https://virtualenv.pypa.io/en/latest/), [Virtualenvwrapper](https://virtualenvwrapper.readthedocs.io/en/latest/) or [Anaconda](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html).
 Common errors indicating there being an issue with your virtual environment configuration include unable to import modules such as
 ```
 Fatal Python error: initfsencoding: unable to load the file system codec
