@@ -18,7 +18,7 @@ This home page just contains links to the following articles:
 
 6. [Development Guidelines](https://github.com/pythonnet/pythonnet/wiki/Development-Guidelines)
 
-7. [Using Python.NET with Virtual Environments](https://github.com/pythonnet/pythonnet/wiki/Using-pythonnet-with-Virtual-Environments)
+7. [Using Python.NET with Virtual Environments](https://github.com/pythonnet/pythonnet/wiki/Using-Python.NET-with-Virtual-Environments)
 
 8. Using Python.NET with F#:
   - [Calling NLTK from F# Using PythonNet](http://www.andrewmolney.name/category/2015/11/15/fsharp-pythonnet.html)
