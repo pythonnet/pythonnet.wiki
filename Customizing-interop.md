@@ -1,8 +1,8 @@
-By default when calling C# code from Python Python.NET will only perform the following conversions: primitive Python types to C# counterparts, Python lists to C# arrays, .NET objects previously passed to C# will be unwrapped and treated as themselves. Everything else is passed as an instance of `PyObject`.
+By default, when calling C# code from Python, Python.NET will only perform the following conversions: primitive Python types to C# counterparts, Python lists to C# arrays, and .NET objects previously passed to C# will be unwrapped and treated as themselves. Everything else is passed as an instance of `PyObject`.
 
-If that is not enough (for example, when you have C# wrappers for Python classes), you might want to have custom conversions to be performed on the parameters, passed from Python. In that case, you can implement `IPyArgumentConverter` interface, or derive from `DefaultPyArgumentConverter`, and override its `TryConvertArgument` method. Then you can tell Python.NET to use your converter when trying to call any methods in your class/assembly using `PyArgConverterAttribute`.
+If that is not enough (for example, when you have C# wrappers for Python classes), you might want to have custom conversions performed on the parameters passed from Python. In that case, you can implement the `IPyArgumentConverter` interface or derive from `DefaultPyArgumentConverter` and override its `TryConvertArgument` method. Then you can tell Python.NET to use your converter when trying to call any methods in your class/assembly using `PyArgConverterAttribute`.
 
-For example, the following converter will whenever an `int` parameter is expected try instead to convert the argument value, passed by Python to `string`, and then parse that string into  an `int`.
+For example, whenever an `int` parameter is expected, the following converter will try to take the argument passed by Python and convert it into a `string`, then parse that `string` into an `int`.
 
 ```csharp
 class CustomArgConverter : DefaultPyArgumentConverter {
@@ -38,4 +38,4 @@ clrObject = CustomArgMarshaling()
 clrObject.CallWithInt("42")
 ```
 
-Note, that this attribute annotation will be used for constructors and property accessors too.
+Note that this attribute annotation will be used for constructors and property accessors too.
