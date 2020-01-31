@@ -1,3 +1,5 @@
+_this feature is not available yet, see [PR](https://github.com/pythonnet/pythonnet/pull/835)_
+
 By default, when calling C# code from Python, Python.NET will only perform the following conversions: primitive Python types to C# counterparts, Python lists to C# arrays, and .NET objects previously passed to C# will be unwrapped and treated as themselves. Everything else is passed as an instance of `PyObject`.
 
 If that is not enough (for example, when you have C# wrappers for Python classes), you might want to have custom conversions performed on the parameters passed from Python. In that case, you can implement the `IPyArgumentConverter` interface or derive from `DefaultPyArgumentConverter` and override its `TryConvertArgument` method. Then you can tell Python.NET to use your converter when trying to call any methods in your class/assembly using `PyArgConverterAttribute`.
