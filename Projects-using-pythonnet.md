@@ -14,7 +14,7 @@
 * [Powershell integration](https://github.com/adamdriscoll/snek) with pythonnet
 * [Microsoft Graph Engine](https://github.com/Microsoft/GraphEngine) and its graph query language
 * [Microsoft Quantum Development Kit](https://github.com/Microsoft/Quantum)
-* [Unity 3D Game Engine](https://github.com/Unity-Technologies/pythonnet) (derivative of Mono runtime)
+* [Unity 3D Game Engine](https://github.com/Unity-Technologies/pythonnet)'s Python for Unity package.
 * [Keysight Technologies](https://www.keysight.com/upload/cmc_upload/All/Keysight_DigitalTestApps_Programming_Guide.pdf), electronics test and measurement equipment and software
 * [Numpy.NET](https://github.com/SciSharp/Numpy.NET) a complete strong typed wrapper of NumPy for .NET 
 * [Python.Included](https://github.com/henon/Python.Included) a Python deployment framework for `pythonnet`
