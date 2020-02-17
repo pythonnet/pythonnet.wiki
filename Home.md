@@ -15,6 +15,7 @@ This home page just contains links to the following articles:
   - [extended](http://pythonnet.github.io)
   - [Call a dynamic library](https://github.com/pythonnet/pythonnet/wiki/How-to-call-a-dynamic-library)
   - [customizing interop](https://github.com/pythonnet/pythonnet/wiki/Customizing-interop)
+  - [Multi-threaded Python.NET](Threading.md)
 
 6. [Development Guidelines](https://github.com/pythonnet/pythonnet/wiki/Development-Guidelines)
 
