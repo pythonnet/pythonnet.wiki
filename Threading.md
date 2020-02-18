@@ -4,10 +4,10 @@ In a multi-threaded environment, it becomes important to manage the Python [Glob
 (GIL)](https://docs.python.org/3/c-api/init.html#thread-state-and-the-global-interpreter-lock).
 
 When calling Python functions, the caller must hold the GIL. Otherwise, you'll
-likely experience crashes.
+likely experience crashes with `AccessViolationException` or data races, that corrupt memory.
 
-When executing in C# or otherwise outside the Python interpreter, consider
-releasing the GIL. Otherwise, you might experience deadlocks or starvation.
+When executing .NET code, consider releasing the GIL to let Python run other
+threads. Otherwise, you might experience deadlocks or starvation.
 
 ### What to do when calling C# from Python
 
