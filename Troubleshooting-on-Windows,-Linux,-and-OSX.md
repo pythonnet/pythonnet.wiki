@@ -60,8 +60,8 @@ To install on Linux some dependencies are required such as:
 Installed CPython is reachable by %PATH% or %PYTHONHOME% environment variables.
 
 # .NET 4.0+ is installed
-
-Pythonnet relies DLR and Hashset only added since CLR 4.0.
+- You may check installed .NET versions with  `reg query "HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\NET Framework Setup\NDP"`
+- Pythonnet relies DLR and Hashset only added since CLR 4.0.
 
 # No left-over 
 
