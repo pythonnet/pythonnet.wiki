@@ -69,7 +69,7 @@ No left-over pythonnet assemblies in CPython folders (such as site-packages) or 
 
 # 3 WinForms demos
 
-Make sure that all 3 WinForms demos are showing without errors:
+Make sure that all [3 WinForms demos](https://github.com/pythonnet/pythonnet/tree/master/demo) are showing without errors:
 * `helloform.py`
 * `splitter.py`
 * `wordpad.py`
