@@ -165,6 +165,28 @@ There are currently (2017-11-20) two options for installing mono on OSX:
 * `export DYLD_LIBRARY_PATH=/Library/Frameworks/Mono.framework/Versions/Current/lib`
 * `USE_OSX_FRAMEWORKS=0 ARCHFLAGS="-arch x86_64" pip install git+https://github.com/pythonnet/pythonnet`
 
+## Installation instructions for Calling Python from .NET:
+
+1. Clone the pythonnet repo (https://github.com/pythonnet/pythonnet)
+2. In the pythonnet folder, `cd src\runtime`
+3. Run `dotnet build -c ReleaseMonoPY3 -f netstandard2.0 Python.Runtime.15.csproj`
+4. Use the built DLL `bin\netstandard2.0\Python.Runtime.dll` as DLL reference, add the belowing into `*.csproj` file,
+
+    ```csproj
+    <ItemGroup>
+        <Reference Include="Python.Runtime">
+            <HintPath>*/bin/netstandard2.0/Python.Runtime.dll</HintPath>
+        </Reference>
+    </ItemGroup>
+    ```
+
+5. Set `DYLD_LIBRARY_PATH` as follows(`LD_LIBRARY_PATH` in linux):
+
+    ```sh
+    export DYLD_LIBRARY_PATH=/Library/Frameworks/Python.framework/Versions/3.7/lib
+    ```
+
+
 ## Installation instructions for Homebrew-Cask mono-mdk:
 You may need to `tap` the caskroom first.
 
