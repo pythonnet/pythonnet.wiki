@@ -14,6 +14,7 @@ This home page just contains links to the following articles:
   - [short](https://github.com/pythonnet/pythonnet/blob/master/README.md) 
   - [extended](http://pythonnet.github.io)
   - [Call a dynamic library](https://github.com/pythonnet/pythonnet/wiki/How-to-call-a-dynamic-library)
+  - [Codecs: .NET <-> Python conversions](https://github.com/pythonnet/pythonnet/wiki/Codecs:-customizing-object-marshalling-between-.NET-and-Python)
   - [customizing interop](https://github.com/pythonnet/pythonnet/wiki/Customizing-interop)
   - [Multi-threaded Python.NET](Threading)
 
