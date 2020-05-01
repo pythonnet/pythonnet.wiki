@@ -16,6 +16,7 @@ This home page just contains links to the following articles:
   - [Call a dynamic library](https://github.com/pythonnet/pythonnet/wiki/How-to-call-a-dynamic-library)
   - [Codecs: .NET <-> Python conversions](https://github.com/pythonnet/pythonnet/wiki/Codecs:-customizing-object-marshalling-between-.NET-and-Python)
   - [customizing interop](https://github.com/pythonnet/pythonnet/wiki/Customizing-interop)
+  - hide your .NET types from Python using [PyExport attribute](https://github.com/pythonnet/pythonnet/wiki/PyExport)
   - [Multi-threaded Python.NET](Threading)
 
 6. [Development Guidelines](https://github.com/pythonnet/pythonnet/wiki/Development-Guidelines)
