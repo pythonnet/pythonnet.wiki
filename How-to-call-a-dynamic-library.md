@@ -50,7 +50,7 @@ With all of that out of the way, down to the real reason you're here: How the he
 
 This is a 4 step process:
 1. Make sure that the directory containing the DLL is in your Python path. The easiest way to do this is by modifying `sys.path`.
-```
+```python
 assembly_path = r"C:\Users\Administrator\Desktop\test\CalcTest\CalcTest\bin\Debug"
 
 import sys
@@ -58,18 +58,18 @@ sys.path.append(assembly_path)
 ```
 
 2. Import the assembly. Note that you don't have to append `.dll` to the end of the assembly name, Python for .Net does that for you automatically.
-```
+```python
 import clr
 clr.AddReference("CalcTest")
 ```
 
 3. Use the namespace as a module to import classes and other DLL goodies.
-```
+```python
 from CalcTestNS import calculate
 ```
 
 4. Use the imported goodies.
-```
+```python
 ct = calculate()
 print(ct.Add(1,1))
 
@@ -78,7 +78,7 @@ print(ct.Sub(*params))
 ```
 
 ### Complete Python Code
-```
+```python
 import clr
 import sys
 
