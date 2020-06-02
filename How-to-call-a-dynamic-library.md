@@ -13,7 +13,7 @@ Python for .Net is concerned exclusively with managed assemblies. You can integr
 For this tutorial, I will be using a very simple C# library for adding and subtracting numbers, which was pulled from this [tutorial](https://www.c-sharpcorner.com/UploadFile/1e050f/creating-and-using-dll-class-library-in-C-Sharp/) and modified slightly to emphasize what information goes where. If you want to build the DLL to try things hands-on, you can do so using the steps in that tutorial.
 
 ### Calculation DLL Code
-```
+```csharp
 using System;
 using System.Collections.Generic;
 using System.Linq;
