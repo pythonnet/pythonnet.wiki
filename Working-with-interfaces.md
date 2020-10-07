@@ -30,4 +30,20 @@ ifc = IExplicit(impl)
 ifc.Add(1, 2)
 ```
 
-TODO: Describe how to use `__implementation__` and `__raw_implementation__`.
+# Extracting the implementation object from an interface object
+
+Python.NET provides two properties for accessing the object implementing the interface:
+
+* `__raw_implementation__` returns the pure CLR object.
+* `__implementation__ ` returns the object after first passing it through Python.NETs encoding/marshalling logic.
+
+This is a way to "cast" from an interface to the implementation class.
+
+Here is an example:
+```python
+import System
+clrVal =  System.Int32(100)
+i = System.IComparable(clrVal)
+100 == i.__implementation__ # True
+clrVal == i.__raw_implementation__ # True
+```
