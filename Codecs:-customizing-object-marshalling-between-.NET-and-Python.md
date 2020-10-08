@@ -1,5 +1,3 @@
-_Unreleased - available only when installed from latest source_
-
 ### Codecs
 
 Python.NET automatically does some conversions between .NET and Python. For example, when Python calls this C# method:
