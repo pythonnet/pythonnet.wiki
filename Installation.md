@@ -27,6 +27,8 @@ or from pull requests, e.g.:
 
 - `pip install git+https://github.com/yagweb/pythonnet@add_scope`
 
+Alternatively, [install using Visual Studio](https://github.com/pythonnet/pythonnet/wiki/Troubleshooting-on-Windows,-Linux,-and-OSX#built-from-master-branch-on-github).
+
 ## Windows binaries from master or pull requests
 
 - https://ci.appveyor.com/project/pythonnet/pythonnet/branch/master
