@@ -24,7 +24,7 @@ Alternative solution is just to change system language to English before buildin
 
 ### 1. Build in Visual Studio
 
-The correct set of compilation symbols are selected with `UCS2` (`UCS4` for `Mono`), `x86` or `x64` build of CPython and Python version flag (`PYTHON2..PYTHON3`, `PYTHON27..PYTHON36`). Visual Studio provides `Release/Debug`, `Mono/Windows`, `Python 2/3`, `x86/x64` configurations from solution, but `PYTHON34..PYTHON36` flags need to be set manually in the properties of the projects `Python.Runtime.csproj` and `clrmodule.csproj` (see [video tutorial](https://youtu.be/oG5mmElsWJM?t=219) for details).
+The correct set of compilation symbols are selected with `UCS2` (`UCS4` for `Mono`), `x86` or `x64` build of CPython and Python version flag (`PYTHON2..PYTHON3`, `PYTHON27..PYTHON36`). Visual Studio provides `Release/Debug`, `Mono/Windows`, `Python 2/3`, `x86/x64` configurations from solution, but `PYTHON34..PYTHON36` flags need to be set manually in the properties of the projects `Python.Runtime.csproj` and `clrmodule.csproj`.
 
 Copy clr.pyd and Python.Runtime.DLL to `PYTHONFOLDER\Lib\site-packages\` or include their location path to search paths 
 
