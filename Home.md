@@ -1,5 +1,3 @@
-Welcome to the Python.NET Wiki!
-
 1. [Installation](https://github.com/pythonnet/pythonnet/wiki/Installation)
 2. [FAQ on StackOverflow](http://stackoverflow.com/questions/tagged/python.net?sort=votes)
 3. [Troubleshooting on Windows, Linux, and OSX](https://github.com/pythonnet/pythonnet/wiki/Troubleshooting-on-Windows,-Linux,-and-OSX)
