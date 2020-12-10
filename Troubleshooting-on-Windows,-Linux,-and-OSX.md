@@ -1,3 +1,7 @@
+### Note: The information on this page may not be up to date with regard to the current master. 
+
+***
+
 Welcome to the pythonnet troubleshooting wiki on Windows, Linux, and OSX!
 
 If you get errors first things to check
