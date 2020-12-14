@@ -46,3 +46,23 @@ The current Nuget packages are severely outdated, for the time being, please bui
 conda install -c conda-forge pythonnet
 ```
 - https://anaconda.org/conda-forge/pythonnet
+
+## Development
+
+To install for development, check out the directory and run
+```
+python setup.py develop
+# or
+pip install -e .
+```
+for the initial setup and
+```
+python setup.py develop
+```
+for subsequent updates.
+
+If you do not require the .NET-into-Python embedding, you only need to run
+```
+python setup.py configure
+```
+once before opening the solution to set up the initial configuration for your respective Python installation.
