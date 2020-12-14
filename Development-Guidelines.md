@@ -26,6 +26,15 @@ To install the current codebase locally run
 pip install .
 ```
 
+To install in editable mode
+```
+pip install -e .
+```
+This means that `import clr` will pick up the version from the development directory. To recompile it after the installation, run
+```
+python setup.py develop
+```
+
 To run clr tests:
 ```
 python -m pytest
