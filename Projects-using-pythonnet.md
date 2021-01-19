@@ -12,8 +12,8 @@
 * Machine learning using Keras, tensorflow, and pythonnet: [\[1\]](http://www.cig2017.com/wp-content/uploads/2017/08/paper_55.pdf) [\[2\]](https://www.quantconnect.com/forum/discussion/1918/update-python-library-support/p1)
 * [OSISOFT](https://pisquare.osisoft.com/people/rborges/blog/2016/08/01/pi-and-python-pithon)
 * [Powershell integration](https://github.com/adamdriscoll/snek) with pythonnet
-* [Microsoft Graph Engine](https://github.com/Microsoft/GraphEngine) and its graph query language
-* [Microsoft Quantum Development Kit](https://github.com/Microsoft/Quantum)
+* [Microsoft Graph Engine](https://github.com/Microsoft/GraphEngine) and its graph query language: Removed in 2018 [\[1\]](https://github.com/microsoft/GraphEngine/commit/aa0dde5c294bd487ac88bb741a2f1b663b9f3daf)
+* [Microsoft Quantum Development Kit](https://github.com/Microsoft/Quantum) [\[1\]](https://github.com/microsoft/Quantum/blob/0f42be8eede1d78db8cd6ae20d7f896d6dae8c50/Interoperability/python/environment.yml)
 * [Unity 3D Game Engine](https://github.com/Unity-Technologies/pythonnet)'s Python for Unity package.
 * [Keysight Technologies](https://www.keysight.com/upload/cmc_upload/All/Keysight_DigitalTestApps_Programming_Guide.pdf), electronics test and measurement equipment and software
 * [Numpy.NET](https://github.com/SciSharp/Numpy.NET) a complete strong typed wrapper of NumPy for .NET 
