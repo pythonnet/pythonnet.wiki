@@ -60,9 +60,3 @@ for the initial setup and
 python setup.py develop
 ```
 for subsequent updates.
-
-If you do not require the .NET-into-Python embedding, you only need to run
-```
-python setup.py configure
-```
-once before opening the solution to set up the initial configuration for your respective Python installation.
