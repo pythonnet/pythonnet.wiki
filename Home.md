@@ -7,6 +7,7 @@
 ### Tutorials
 - [short](https://github.com/pythonnet/pythonnet/blob/master/README.rst) 
 - [extended](http://pythonnet.github.io)
+- [Basic embedding in C#](https://github.com/pythonnet/pythonnet/issues/1348)
 - [Call a dynamic library](https://github.com/pythonnet/pythonnet/wiki/How-to-call-a-dynamic-library)
 - [Codecs: .NET <-> Python conversions](https://github.com/pythonnet/pythonnet/wiki/Codecs:-customizing-object-marshalling-between-.NET-and-Python)
 - [customizing interop](https://github.com/pythonnet/pythonnet/wiki/Customizing-interop)
