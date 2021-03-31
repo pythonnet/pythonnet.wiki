@@ -32,13 +32,11 @@ Select `job name` ⇒ `artifacts`
 
 ## nuget
 
-The current Nuget packages are severely outdated, for the time being, please build the binaries yourself. We cannot provide support for the Nuget packages right now, in particular not for the ones that are created from forks.
+We do not provide support for unofficial forks of Python.NET.
 
-- https://www.nuget.org/packages/pythonnet/2.3.0-py27-dotnet
-- https://www.nuget.org/packages/pythonnet/2.3.0-py35-dotnet
-- https://www.nuget.org/packages/pythonnet_py27_dotnet/
-- https://www.nuget.org/packages/pythonnet_py35_dotnet/
-- [progress](https://github.com/pythonnet/pythonnet/issues/165)
+The official NuGet package (3.0 preview for Python 3.x) is available:
+
+[![universal 3.0 previews for Python 3.x on NuGet](https://img.shields.io/nuget/v/pythonnet)](https://www.nuget.org/packages/pythonnet/)
 
 ## conda (Anaconda)
 
