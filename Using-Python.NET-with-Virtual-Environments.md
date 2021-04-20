@@ -1,17 +1,19 @@
 # Using Python.NET with Virtual Environments
 This is a simple tutorial on how to use Python.NET with virtual environments, created via [Virtualenv](https://virtualenv.pypa.io/en/latest/), [Virtualenvwrapper](https://virtualenvwrapper.readthedocs.io/en/latest/) or [Anaconda](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html).
-Common errors indicating there being an issue with your virtual environment configuration include unable to import modules such as
+Common errors indicating there being an issue with your virtual environment configuration include unable to import modules and external DLLs such as
 ```
 Fatal Python error: initfsencoding: unable to load the file system codec
 ModuleNotFoundError: No module named 'encodings'
 ```
-and unable to load PythonXXX.dll.
+and unable to load PythonXXX.dll or Could not load dynamic library 'cublas64_11.dll'; dlerror: cublas64_11.dll not found.
 
-To use your virtual environment, you must configure the environment variables `PATH`, `PYTHONHOME` and `PYTHONPATH` to point to your virtual environment and not to any other python sources. This should be done **before** setting the python path on the `PythonEngine`. Both `PATH` and `PYTHONHOME` just need to point to your virtual environment
+To use your virtual environment, you must configure the environment variables `PATH`, `PYTHONHOME` and `PYTHONPATH` to point to your virtual environment and not to any other python sources. This should be done **before** setting the python path on the `PythonEngine`. The `PATH` environmental variable needs to but updated to include the path to your virtual environment and the `PYTHONHOME` variable just needs to point to your virtual environment.
 ```csharp
 var pathToVirtualEnv = @"path\to\env";
 
-Environment.SetEnvironmentVariable("PATH", pathToVirtualEnv, EnvironmentVariableTarget.Process);
+var path = Environment.GetEnvironmentVariable("PATH").TrimEnd(';');
+path = string.IsNullOrEmpty(path) ? pathToVirtualEnv : path + ";" + pathToVirtualEnv;
+Environment.SetEnvironmentVariable("PATH", path, EnvironmentVariableTarget.Process);
 Environment.SetEnvironmentVariable("PYTHONHOME", pathToVirtualEnv, EnvironmentVariableTarget.Process);            
 ``` 
 however `PYTHONPATH` needs to point to the `Lib` sub-directory as well as the `Lib\site-packages` sub-directory.
@@ -37,7 +39,11 @@ namespace Virtualenv.Example
         public void Main()
         {
             var pathToVirtualEnv = @"path\to\env";
-
+            
+            // be sure not to overwrite your existing "PATH" environmental variable.
+            var path = Environment.GetEnvironmentVariable("PATH").TrimEnd(';');
+            path = string.IsNullOrEmpty(path) ? pathToVirtualEnv : path + ";" + pathToVirtualEnv;
+            Environment.SetEnvironmentVariable("PATH", path, EnvironmentVariableTarget.Process);
             Environment.SetEnvironmentVariable("PATH", pathToVirtualEnv, EnvironmentVariableTarget.Process);
             Environment.SetEnvironmentVariable("PYTHONHOME", pathToVirtualEnv, EnvironmentVariableTarget.Process);
             Environment.SetEnvironmentVariable("PYTHONPATH", $"{pathToVirtualEnv}\\Lib\\site-packages;{pathToVirtualEnv}\\Lib", EnvironmentVariableTarget.Process);
@@ -54,4 +60,5 @@ Here are some related posts with more information.
 * [StackOverflow](https://stackoverflow.com/questions/47559658/pythonnet-embedding-python-in-net-example-failing-to-load-module)
 * [Issue 463](https://github.com/pythonnet/pythonnet/issues/463)
 * [Issue 259](https://github.com/pythonnet/pythonnet/issues/259)
+* [Issue 1444]https://github.com/pythonnet/pythonnet/issues/1444)
 * [Troubleshooting Python.NET initialization problems (.NET Core) with virtual environments](https://gist.github.com/AMArostegui/9b2ecf9d87042f2c119e417b4e38524b)
