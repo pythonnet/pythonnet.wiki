@@ -61,4 +61,5 @@ Here are some related posts with more information.
 * [Issue 463](https://github.com/pythonnet/pythonnet/issues/463)
 * [Issue 259](https://github.com/pythonnet/pythonnet/issues/259)
 * [Issue 1444](https://github.com/pythonnet/pythonnet/issues/1444)
+* [Issue 1478](https://github.com/pythonnet/pythonnet/issues/1478)
 * [Troubleshooting Python.NET initialization problems (.NET Core) with virtual environments](https://gist.github.com/AMArostegui/9b2ecf9d87042f2c119e417b4e38524b)
