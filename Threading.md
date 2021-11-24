@@ -133,8 +133,7 @@ After the Python interpreter initializes, the main thread holds the GIL.
 
 If a thread is executing C# code while holding the GIL, there's nothing that
 releases the GIL. Other threads will then be blocked indefinitely from running
-Python code. This is the case when 
-This is the case when you embed Python in a C# application without
+Python code. This is the case when you embed Python in a C# application without
 explicitly releasing the GIL.
 
 When you embed Python in a C# application, if the main thread holds the GIL but
