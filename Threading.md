@@ -36,6 +36,17 @@ When shutting down, either allow the process to exit on its own, or call:
 PythonEngine.EndAllowThreads(m_threadState);
 PythonEngine.Shutdown();
 ```
+#### Shutting down from a different thread
+
+If your application initializes Python from one thread but is unable to shut it
+down from that thread, special care must be taken. Like above, you may allow your
+process to shut down on its own, and Python will handle shutting itself down.
+
+However, if you need to shut Python down manually, the call to `PythonEngine.EndAllowThreads()`
+must be omitted. If it is called, the Python runtime won't be able to acquire the GIL
+when the call to `PythonEngine.Shutdown()` is performed, resulting in a deadlock.
+
+#### Calling into Python
 
 In between, when you call into Python, it is critical to acquire the GIL.
 The easiest way to achieve this is with a `using(Py.GIL())` block:
