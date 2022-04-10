@@ -1,6 +1,6 @@
 # Calling methods of explicitly implemented interfaces
 
-If a class implements an interface explicitly, you will have to "cast" an object to that interface in order to before its methods. Consider the following C# code:
+If a class implements an interface explicitly, you will have to "cast" an object to that interface in order to before invoking its methods. Consider the following C# code:
 
 ```C#
 namespace Example {
