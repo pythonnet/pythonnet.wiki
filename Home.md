@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+
 * [Installation](https://github.com/pythonnet/pythonnet/wiki/Installation)
 * [FAQ on StackOverflow](http://stackoverflow.com/questions/tagged/python.net?sort=votes)
 * [Development Guidelines](https://github.com/pythonnet/pythonnet/wiki/Development-Guidelines)
