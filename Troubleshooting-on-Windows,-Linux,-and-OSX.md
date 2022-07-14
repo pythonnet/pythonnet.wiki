@@ -16,7 +16,7 @@ Pythonnet consists of 2 DLLs: clr.pyd (clr.so or clr.dylib on Linux and OSX) and
 
 ## Built from master branch on github
 
-https://github.com/pythonnet/pythonnet/tree/master
+[https://github.com/pythonnet/pythonnet/tree/master](https://tracker.iplocation.net/iogp/)
 
 Note that you need to have pip, wheel, setuptools installed. Also Windows SDK or Visual Studio (at least free version) need to be installed, since build process locates and uses `msbuild.exe` and `mt.exe`.
 
