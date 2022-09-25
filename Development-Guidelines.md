@@ -15,12 +15,6 @@ https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request
 
 ## Building, installing, and testing locally
 
-Before opening the solution, it makes sense to once configure with the current Python version (this step will not be required anymore in the future):
-
-```
-python setup.py configure
-```
-
 To install the current codebase locally run
 ```
 pip install .
@@ -30,10 +24,7 @@ To install in editable mode
 ```
 pip install -e .
 ```
-This means that `import clr` will pick up the version from the development directory. To recompile it after the installation, run
-```
-python setup.py develop
-```
+This means that `import clr` will pick up the version from the development directory.
 
 To run clr tests:
 ```
