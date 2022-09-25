@@ -1,7 +1,6 @@
 * [Installation](https://github.com/pythonnet/pythonnet/wiki/Installation)
 * [FAQ on StackOverflow](http://stackoverflow.com/questions/tagged/python.net?sort=votes)
 * [Development Guidelines](https://github.com/pythonnet/pythonnet/wiki/Development-Guidelines)
-* [Troubleshooting on Windows, Linux, and OSX](https://github.com/pythonnet/pythonnet/wiki/Troubleshooting-on-Windows,-Linux,-and-OSX)
 * [Projects using Python.NET](https://github.com/pythonnet/pythonnet/wiki/Projects-using-pythonnet)
 
 ### Tutorials
