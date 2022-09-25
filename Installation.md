@@ -49,12 +49,5 @@ conda install -c conda-forge pythonnet
 
 To install for development, check out the directory and run
 ```
-python setup.py develop
-# or
 pip install -e .
 ```
-for the initial setup and
-```
-python setup.py develop
-```
-for subsequent updates.
