@@ -8,19 +8,7 @@ See https://pypi.python.org/pypi/pythonnet. Platform-independent precompiled whe
 
 `pip install git+https://github.com/pythonnet/pythonnet`
 
-or download the zip archive of master branch (or run `git clone https://github.com/pythonnet/pythonnet`) 
-and run these commands from unzipped directory:
-
-```
-pip install .
-```
-or from pull requests, e.g.:
-
-```
-pip install git+https://github.com/yagweb/pythonnet@add_scope
-```
-
-## nuget
+## NuGet
 
 We do not provide support for forks of Python.NET. The official NuGet package is available at:
 
