@@ -4,7 +4,7 @@
 
 See https://pypi.python.org/pypi/pythonnet. Platform-independent precompiled wheels are available.
 
-## GitHub installation from master branch
+## From source
 
 `pip install git+https://github.com/pythonnet/pythonnet`
 
