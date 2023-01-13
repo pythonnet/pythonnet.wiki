@@ -1,7 +1,3 @@
-If you have issues during installation, then here is troubleshooting wiki:
-
-https://github.com/pythonnet/pythonnet/wiki/Troubleshooting-on-Windows,-Linux,-and-OSX
-
 ## PyPI
 
 `pip install pythonnet`
