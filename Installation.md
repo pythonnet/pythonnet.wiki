@@ -6,7 +6,7 @@ https://github.com/pythonnet/pythonnet/wiki/Troubleshooting-on-Windows,-Linux,-a
 
 `pip install pythonnet`
 
-See https://pypi.python.org/pypi/pythonnet. Wheels on Windows are available.
+See https://pypi.python.org/pypi/pythonnet. Platform-independent precompiled wheels are available.
 
 ## GitHub installation from master branch
 
@@ -24,19 +24,11 @@ or from pull requests, e.g.:
 pip install git+https://github.com/yagweb/pythonnet@add_scope
 ```
 
-## Windows binaries from master or pull requests
-
-- https://ci.appveyor.com/project/pythonnet/pythonnet/branch/master
-
-Select `job name` ⇒ `artifacts`
-
 ## nuget
 
-We do not provide support for unofficial forks of Python.NET.
+We do not provide support for forks of Python.NET. The official NuGet package is available at:
 
-The official NuGet package (3.0 preview for Python 3.x) is available:
-
-[![universal 3.0 previews for Python 3.x on NuGet](https://img.shields.io/nuget/v/pythonnet)](https://www.nuget.org/packages/pythonnet/)
+https://www.nuget.org/packages/pythonnet/
 
 ## conda (Anaconda)
 
