@@ -19,4 +19,4 @@
 * [Numpy.NET](https://github.com/SciSharp/Numpy.NET) a complete strong typed wrapper of NumPy for .NET 
 * [Python.Included](https://github.com/henon/Python.Included) a Python deployment framework for `pythonnet`
 * [Gradient](https://losttech.software/gradient.html) statically-typed binding for TensorFlow and parts of NumPy.
-* {pyRevit](https://github.com/eirannejad/pyRevit) Rapid Application Development (RAD) Environment for Autodesk Revit®
+* [pyRevit](https://github.com/eirannejad/pyRevit) Rapid Application Development (RAD) Environment for Autodesk Revit®
