@@ -9,8 +9,11 @@ operation system windows 11 64bit
 
 
 Details:
-I am new to Python, and recently I want to reverse engineering one of the pyinstaller exe into bunch of py and pyc.
-The UI is use C# WPF and main function is to use python.
+I am new to Python, and recently I want to reverse engineering one of the pyinstaller exe into bunch of pyc.
+Then I use pycdc.exe to decompile pyc into py file.
+The code is not complete, but have already show most of it. 
+The original tool, UI is use C# WPF and main function is to use python.
+
 I have two issue / question :
 1. Why it show **cannot find reference 'addreference' in 'clr.py'**
 ![image](https://github.com/pythonnet/pythonnet/assets/32754702/2a323249-dc24-484a-8ac3-0ab0a668234e)
