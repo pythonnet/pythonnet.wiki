@@ -6,7 +6,7 @@
 * [pySMS](https://github.com/IanDoarn/pySMS) Python based website automation toolset
 * [MatMRI/PyMRI](http://www.proteus-mrighifu.net/matmri.html), library for communication with Magnetic Resonance Imaging (MRI) systems: 
 * [Load a shared library](https://github.com/MSLNZ/msl-loadlib) (and access a 32-bit library from 64-bit Python)
-* [Toga GUI toolkit](https://github.com/pybee/toga/tree/master/src/winforms) for Python from PyBee (BeeWare) project
+* [Toga GUI toolkit](https://github.com/beeware/toga/tree/main/winforms) for Python from PyBee (BeeWare) project
 * [DWSIM](https://github.com/DanWBR/dwsim5/blob/master/DWSIM.UnitOperations/Unit%20Operations/PythonScriptUO.vb) open-source process simulator written in VB.NET:
 * [DSPACE](https://www.dspace.com/support/patches/TASC/PAPI/HIL_API_Python_XIL_API_PythonNET_MigrationGuide.pdf) embedded control and software
 * Machine learning using Keras, tensorflow, and pythonnet: [\[1\]](http://www.cig2017.com/wp-content/uploads/2017/08/paper_55.pdf) [\[2\]](https://www.quantconnect.com/forum/discussion/1918/update-python-library-support/p1)
