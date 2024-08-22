@@ -57,7 +57,7 @@ void Foo() {
     // Don't access Python up here.
     using(Py.GIL()) {
         // Safe to access Python here.
-        dynamic mymodule = PythonEngine.ImportModule("mymodule");
+        dynamic mymodule = PyModule.Import("mymodule");
         dynamic myfunction = mymodule.myfunction;
         m_result = myfunction();
     }
@@ -107,7 +107,7 @@ def launch_hello():
 Which we call from the main thread in C#:
 ```csharp
 using (Py.GIL()) {
-    dynamic mymodule = PythonEngine.ImportModule("mymodule");
+    dynamic mymodule = PyModule.Import("mymodule");
     mymodule.launch_hello();
 }
 ```
@@ -118,7 +118,7 @@ Finally, say in C# we have a second thread while the main thread isn't
 executing anything. When the second thread tries to execute this code:
 ```csharp
 using (Py.GIL()) {
-    dynamic osModule = PythonEngine.ImportModule("mymodule");
+    dynamic osModule = PyModule.Import("mymodule");
     string cwd = osModule.getcwd();
     System.Console.Write($"Current directory is: {cwd}");
 }
