@@ -17,5 +17,3 @@
 ### Using Python.NET with F#
 - [Calling NLTK from F# Using PythonNet](https://olney.ai/category/2015/11/15/fsharp-pythonnet.html)
 - [Having Fun with Computation Expressions](https://matthid.de/blog/post/2016-05-28/having-fun-with-computation-expressions)
-
-lol
