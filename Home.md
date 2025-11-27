@@ -3,7 +3,7 @@
 * [Development Guidelines](https://github.com/pythonnet/pythonnet/wiki/Development-Guidelines)
 * [Projects using Python.NET](https://github.com/pythonnet/pythonnet/wiki/Projects-using-pythonnet)
 
-### Tutorials
+### Tutorials 
 - [short](https://github.com/pythonnet/pythonnet/blob/master/README.rst) 
 - [extended](http://pythonnet.github.io)
 - [Basic embedding in C#](https://github.com/pythonnet/pythonnet/issues/1348)
